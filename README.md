@@ -1,16 +1,85 @@
-# React + Vite
+# Assignment : 5
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Name : MD Tito Miya
 
-Currently, two official plugins are available:
+### Email : Mohammadtitomia420@gmail.com 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live URL : https://696fb2c2eb3392702a5c24b6--spontaneous-mooncake-f05b27.netlify.app/
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📇 Contact List React Project
 
-## Expanding the ESLint configuration
+এই প্রজেক্টটি একটি **Contact Management Application** যেখানে ব্যবহারকারী contact list দেখতে, search করতে, edit ও delete করতে পারে।
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Frontend তৈরি করা হয়েছে **React** দিয়ে এবং UI styling এর জন্য ব্যবহার করা হয়েছে **Bootstrap**। Backend হিসেবে ব্যবহার করা হয়েছে **Node.js + json-server**, যা **Render** এ deploy করা।
+
+---
+
+## 🚀 Live Backend Server
+
+Backend সার্ভারটি Render এ deploy করা হয়েছে: https://assignment5-backend-react.onrender.com/contacts
+
+---
+
+## ✨ Features
+
+* 📄 সকল contact list দেখানো
+* 🔍 নাম দিয়ে contact search
+* ✏️ Contact edit করা
+* 🗑️ Contact delete করা
+* ⚡ Simple REST API based system
+
+---
+
+## 🛠️ Technologies Used
+
+### Frontend
+
+* React JS
+* Bootstrap
+
+### Backend
+
+* Node.js
+* json-server
+* Render (Deployment)
+
+---
+
+## 📡 API Endpoints
+
+| Method | Endpoint      | Description            |
+| ------ | ------------- | ---------------------- |
+| GET    | /contacts     | সব contacts পাওয়া যাবে |
+| GET    | /contacts/:id | নির্দিষ্ট contact      |
+| POST   | /contacts     | নতুন contact যোগ       |
+| PUT    | /contacts/:id | contact update         |
+| DELETE | /contacts/:id | contact delete         |
+
+---
+
+## ▶️ How to Run Locally
+
+### Backend
+hit the url : https://assignment5-backend-react.onrender.com/contacts
+
+```
+
+### Frontend
+
+```bash
+npm install
+npm run dev
+```
+
+---
+
+## 📌 Notes
+
+* Backend আলাদা ভাবে Render এ deploy করা হয়েছে
+* Frontend থেকে API call করা হয় live server URL ব্যবহার করে
+* Assignment submission এর জন্য তৈরি করা প্রজেক্ট
+
+---
+Thank You so much.
